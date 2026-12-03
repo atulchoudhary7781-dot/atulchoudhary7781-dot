@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080611,35:251142,65:641e35,100:d5a54b&height=230&section=header&text=ATUL%20CHOUDHARY&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20PRODUCT%20ENGINEER%20%2F%2F%20BEYOND%20THE%20LIMITS%20OF%20INTELLIGENCE&descAlignY=60&descSize=14" alt="Atul Choudhary — AI Product Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080611,35:251142,65:641e35,100:d5a54b&height=230&section=header&text=ATUL%20&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20PRODUCT%20ENGINEER%20%2F%2F%20BEYOND%20THE%20LIMITS%20OF%20INTELLIGENCE&descAlignY=60&descSize=14" alt="Atul — AI Product Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=20&duration=2600&pause=1100&color=36D9F5&center=true&vCenter=true&width=670&lines=INITIALIZING+THE+NEXT+GENERATION+OF+AI...;AI+PRODUCT+ENGINEER+%7C+NEW+DELHI;AGENTIC+AI+%7C+RAG+%7C+MULTI-AGENT+SYSTEMS;BUILDING+BEYOND+THE+LIMITS" alt="AI Product Engineer working on agentic AI, RAG and multi-agent systems" />
 
@@ -33,7 +33,7 @@
 
 ```text
 ┌──────────────────────────────────────────────────────────┐
-│  OPERATOR  :  ATUL CHOUDHARY                             │
+│  OPERATOR  :  ATUL                                       │
 │  ROLE      :  AI PRODUCT ENGINEER                        │
 │  LOCATION  :  NEW DELHI, INDIA                           │
 │  MISSION   :  BUILD INTELLIGENT, PRACTICAL AI PRODUCTS   │
